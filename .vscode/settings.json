@@ -1,0 +1,38 @@
+{
+  "claudeCode.preferredLocation": "panel",
+  "claudeCode.selectedModel": "minimax-m2.7",
+  "claudeCode.environmentVariables": [
+    {
+      "name": "ANTHROPIC_BASE_URL",
+      "value": "https://api.minimax.io/anthropic"
+    },
+    {
+      "name": "ANTHROPIC_AUTH_TOKEN",
+      "value": "sk-cp-nvToh30Pj7RzUlGga6u-aypC_kl6HLHEknVrpjzb4tZlkpMuUtWDmkn6kdm1e9D8yZCXmaT_M2T9n0pRFZkfFvkWFJt2Dv0VUfMl_G56v--7g0gVCnQH5ek"
+    },
+    {
+      "name": "API_TIMEOUT_MS",
+      "value": "3000000"
+    },
+    {
+      "name": "CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC",
+      "value": "1"
+    },
+    {
+      "name": "ANTHROPIC_MODEL",
+      "value": "MiniMax-M2.7"
+    },
+    {
+      "name": "ANTHROPIC_DEFAULT_SONNET_MODEL",
+      "value": "MiniMax-M2.7"
+    },
+    {
+      "name": "ANTHROPIC_DEFAULT_OPUS_MODEL",
+      "value": "MiniMax-M2.7"
+    },
+    {
+      "name": "ANTHROPIC_DEFAULT_HAIKU_MODEL",
+      "value": "MiniMax-M2.7"
+    }
+  ]
+}
